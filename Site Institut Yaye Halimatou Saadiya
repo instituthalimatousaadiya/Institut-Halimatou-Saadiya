@@ -1,0 +1,166 @@
+# Recréons le fichier HTML après réinitialisation de l'environnement.
+
+html_content = """
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Institut Islamique Yaye Halimatou Saadiya</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            color: #fff;
+        }
+        header {
+            background-color: #0b1f3a;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header img {
+            max-width: 150px;
+            border-radius: 50%;
+        }
+        header h1 {
+            color: #d4af37;
+            margin-top: 10px;
+        }
+        header h2 {
+            font-family: 'Amiri', serif;
+            color: #d4af37;
+            font-size: 1.5em;
+        }
+        nav {
+            background-color: #d4af37;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #0b1f3a;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 40px 20px;
+            background-color: #0b1f3a;
+        }
+        h3 {
+            color: #d4af37;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+        }
+        ul li {
+            margin: 10px 0;
+        }
+        .gallery img {
+            max-width: 300px;
+            margin: 10px;
+            border: 3px solid #d4af37;
+            border-radius: 8px;
+        }
+        footer {
+            background-color: #d4af37;
+            color: #0b1f3a;
+            text-align: center;
+            padding: 20px;
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<header id="accueil">
+    <img src="logo_ecole.jpeg" alt="Logo Institut">
+    <h1>Institut Islamique Yaye Halimatou Saadiya</h1>
+    <h2>المعهد الإسلامي ياي حليمة السعدية</h2>
+</header>
+
+<nav>
+    <a href="#modules">Modules</a>
+    <a href="#cycles">Cycles</a>
+    <a href="#regime">Régime</a>
+    <a href="#valeurs">Valeurs</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#contacts">Contacts</a>
+</nav>
+
+<section id="modules">
+    <h3>Modules</h3>
+    <ul>
+        <li>Mémorisation du Coran et Enseignement Islamique</li>
+        <li>Enseignement général</li>
+    </ul>
+</section>
+
+<section id="cycles">
+    <h3>Cycles</h3>
+    <ul>
+        <li>Préscolaire</li>
+        <li>Primaire</li>
+    </ul>
+</section>
+
+<section id="regime">
+    <h3>Régime</h3>
+    <ul>
+        <li>Internat</li>
+        <li>Externat</li>
+        <li>Demi-internat</li>
+    </ul>
+</section>
+
+<section id="valeurs">
+    <h3>Valeurs</h3>
+    <ul>
+        <li>Discipline</li>
+        <li>Excellence</li>
+        <li>Éducation Islamique</li>
+    </ul>
+</section>
+
+<section id="galerie" class="gallery" style="text-align:center;">
+    <h3>Galerie</h3>
+    <img src="logo_ecole.jpeg" alt="Logo">
+    <img src="photo_classe.jpeg" alt="Photo de classe">
+</section>
+
+<section id="contacts">
+    <h3>Contacts</h3>
+    <p style="text-align:center;">
+        📞 <a href="tel:+221786881105" style="color:#d4af37;">78 688 11 05</a> / 
+        <a href="tel:+221772410116" style="color:#d4af37;">77 241 01 16</a> <br>
+        💬 <a href="https://wa.me/221786881105" style="color:#d4af37;">WhatsApp</a> / 
+        <a href="https://wa.me/221772410116" style="color:#d4af37;">WhatsApp</a> / 
+        <a href="https://wa.me/221774469415" style="color:#d4af37;">WhatsApp</a> <br>
+        📧 <a href="mailto:instituthalimatousaadiya17@gmail.com" style="color:#d4af37;">instituthalimatousaadiya17@gmail.com</a> <br>
+        📍 Tivaouane Peulh, APIX îlot 1
+    </p>
+    <iframe src="https://www.google.com/maps?q=Tivaouane%20Peulh%20APIX%20ilot%201&output=embed"></iframe>
+</section>
+
+<footer>
+    &copy; 2025 Institut Islamique Yaye Halimatou Saadiya - Tous droits réservés
+</footer>
+
+</body>
+</html>
+"""
+
+# Sauvegarde du fichier HTML
+file_path = "/mnt/data/index.html"
+with open(file_path, "w", encoding="utf-8") as f:
+    f.write(html_content)
+
+file_path
